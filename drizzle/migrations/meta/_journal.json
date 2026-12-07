@@ -15,6 +15,13 @@
       "when": 1790234027021,
       "tag": "0001_create_listings_and_photo_policies",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796639343779,
+      "tag": "0002_restrict_profile_and_listing_photo_access",
+      "breakpoints": true
     }
   ]
 }
