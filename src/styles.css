@@ -104,7 +104,7 @@
   --sidebar-ring: oklch(0.704 0.04 256.788);
   --ink: oklch(0.145 0 0);
   --paper: oklch(0.965 0.012 87);
-  --coral: oklch(0.67 0.16 41);
+  --coral: oklch(0.6261048836 0.1558796952 38.3976746677); /* #D4603A */
   --periwinkle: oklch(0.7 0.105 274);
 }
 
@@ -469,7 +469,7 @@
 }
 
 /* Inserat-Formular: Validierung & Mehrfachfotos */
-.req { color: var(--coral, #E2704A); margin-left: 2px; }
+.req { color: var(--coral); margin-left: 2px; }
 .field-error { font-family: var(--font-mono); font-size: .58rem; font-weight: 600; color: #b3361a; margin: 4px 0 0; }
 .has-error input, .has-error select, .has-error textarea, .has-error .photo-drop, .has-error .choice-row { outline: 2px solid #b3361a; outline-offset: 2px; }
 .char-count { justify-self: end; font-family: var(--font-mono); font-size: .54rem; opacity: .7; }
