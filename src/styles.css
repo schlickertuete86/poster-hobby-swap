@@ -106,6 +106,7 @@
   --paper: oklch(0.965 0.012 87);
   --coral: oklch(0.6261048836 0.1558796952 38.3976746677); /* #D4603A */
   --periwinkle: oklch(0.7 0.105 274);
+  --offer-label-foreground: oklch(1 0 0);
 }
 
 .dark {
@@ -265,7 +266,7 @@
 .action-button:hover, .action-button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
 .type-chip:hover, .type-chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
 .tag-chip:hover, .tag-chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
-.type-badge--angebot { background: var(--ink); color: var(--coral); }
+.type-badge--angebot { background: var(--ink); color: var(--offer-label-foreground); }
 .type-badge--gesuch { background: var(--ink); color: var(--paper); }
 .site-nav a { display: flex; align-items: center; color: var(--ink); text-decoration: none; padding: 10px 22px; border-bottom: 2px solid transparent; }
 .site-nav a + a { border-left: 1px solid var(--ink); }
