@@ -38,7 +38,7 @@ export const findProjectHelp = createServerFn({ method: "POST" })
     const result = streamText({
       model: lovable.responses("openai/gpt-6-astra"),
       output: Output.object({ schema: ResultSchema }),
-      prompt: `Du bist der Projektfinder von Hobby Hopper. Eine Person möchte dieses Projekt starten: "${data.query}".
+      prompt: `Du bist der Projektfinder von Hobby Hoppa. Eine Person möchte dieses Projekt starten: "${data.query}".
 
 Aktuelle Materialinserate auf der Plattform:
 ${listingCatalog}

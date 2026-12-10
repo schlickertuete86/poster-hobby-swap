@@ -9,9 +9,9 @@ import { communityProjects, listings } from "../lib/catalog";
 
 export const Route = createFileRoute("/projekt-hilfe")({
   head: () => ({ meta: [
-    { title: "Projektfinder | Hobby Hopper" },
+    { title: "Projektfinder | Hobby Hoppa" },
     { name: "description", content: "Projektidee eingeben und passende Materialinserate sowie Community-Projekte finden." },
-    { property: "og:title", content: "Projektfinder | Hobby Hopper" },
+    { property: "og:title", content: "Projektfinder | Hobby Hoppa" },
     { property: "og:description", content: "Projektidee eingeben und passende Materialien sowie Community-Projekte finden." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },

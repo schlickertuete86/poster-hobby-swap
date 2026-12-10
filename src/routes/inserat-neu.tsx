@@ -9,10 +9,10 @@ import { addMockListing } from "../lib/mock-listings";
 export const Route = createFileRoute("/inserat-neu")({
   component: NewListingPage,
   head: () => ({ meta: [
-    { title: "Inserat einstellen | Hobby Hopper" },
+    { title: "Inserat einstellen | Hobby Hoppa" },
     { name: "description", content: "Material verschenken, tauschen oder ein Gesuch veröffentlichen." },
-    { property: "og:title", content: "Inserat einstellen | Hobby Hopper" },
-    { property: "og:description", content: "Ein neues Material-Inserat bei Hobby Hopper veröffentlichen." },
+    { property: "og:title", content: "Inserat einstellen | Hobby Hoppa" },
+    { property: "og:description", content: "Ein neues Material-Inserat bei Hobby Hoppa veröffentlichen." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary" },
   ] }),

@@ -14,7 +14,7 @@ export function PosterShell({ children }: { children: ReactNode }) {
       <div className="content-scrim" aria-hidden="true" />
       <div className="site-shell">
         <header className="site-header">
-          <Link to="/" className="brand" aria-label="Hobby Hopper Startseite">
+          <Link to="/" className="brand" aria-label="Hobby Hoppa Startseite">
             <span>HOBBY</span><span>HOPPA</span>
           </Link>
           <nav className="site-nav" aria-label="Hauptnavigation">

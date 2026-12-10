@@ -15,9 +15,9 @@ export const Route = createFileRoute("/")({
   notFoundComponent: () => <p className="empty-state">DIESE SEITE GIBT ES NICHT.</p>,
   head: () => ({
     meta: [
-      { title: "Materialbörse | Hobby Hopper" },
+      { title: "Materialbörse | Hobby Hoppa" },
       { name: "description", content: "Ungenutzte Kreativmaterialien in deiner Nähe finden, anfragen und weitergeben." },
-      { property: "og:title", content: "Materialbörse | Hobby Hopper" },
+      { property: "og:title", content: "Materialbörse | Hobby Hoppa" },
       { property: "og:description", content: "Ungenutzte Kreativmaterialien finden, anfragen und weitergeben." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

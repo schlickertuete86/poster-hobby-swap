@@ -5,10 +5,10 @@ import { communityProjects } from "../lib/catalog";
 
 export const Route = createFileRoute("/inspiration")({
   head: () => ({ meta: [
-    { title: "Inspiration aus der Community | Hobby Hopper" },
-    { name: "description", content: "Fertige kreative Projekte aus der Hobby-Hopper-Community entdecken." },
-    { property: "og:title", content: "Inspiration aus der Community | Hobby Hopper" },
-    { property: "og:description", content: "Fertige kreative Projekte aus der Hobby-Hopper-Community entdecken." },
+    { title: "Inspiration aus der Community | Hobby Hoppa" },
+    { name: "description", content: "Fertige kreative Projekte aus der Hobby-Hoppa-Community entdecken." },
+    { property: "og:title", content: "Inspiration aus der Community | Hobby Hoppa" },
+    { property: "og:description", content: "Fertige kreative Projekte aus der Hobby-Hoppa-Community entdecken." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },
   ] }),

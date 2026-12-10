@@ -78,10 +78,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Hobby Hopper" },
+      { title: "Hobby Hoppa" },
       { name: "description", content: "Kreativmaterialien weitergeben und entdecken." },
-      { name: "author", content: "Hobby Hopper" },
-      { property: "og:title", content: "Hobby Hopper" },
+      { name: "author", content: "Hobby Hoppa" },
+      { property: "og:title", content: "Hobby Hoppa" },
       { property: "og:description", content: "Kreativmaterialien weitergeben und entdecken." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

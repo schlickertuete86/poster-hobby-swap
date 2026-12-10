@@ -10,10 +10,10 @@ import { lovable } from "../integrations/lovable";
 export const Route = createFileRoute("/auth")({
   validateSearch: (search) => z.object({ redirect: z.string().optional() }).parse(search),
   head: () => ({ meta: [
-    { title: "Anmelden oder registrieren | Hobby Hopper" },
-    { name: "description", content: "Bei Hobby Hopper anmelden oder ein neues Community-Konto erstellen." },
-    { property: "og:title", content: "Anmelden oder registrieren | Hobby Hopper" },
-    { property: "og:description", content: "Teil der Hobby-Hopper-Community werden." },
+    { title: "Anmelden oder registrieren | Hobby Hoppa" },
+    { name: "description", content: "Bei Hobby Hoppa anmelden oder ein neues Community-Konto erstellen." },
+    { property: "og:title", content: "Anmelden oder registrieren | Hobby Hoppa" },
+    { property: "og:description", content: "Teil der Hobby-Hoppa-Community werden." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary" },
   ] }),
