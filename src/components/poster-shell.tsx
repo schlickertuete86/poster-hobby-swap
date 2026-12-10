@@ -15,7 +15,7 @@ export function PosterShell({ children }: { children: ReactNode }) {
       <div className="site-shell">
         <header className="site-header">
           <Link to="/" className="brand" aria-label="Hobby Hopper Startseite">
-            <span>HOBBY</span><span>HOPPER</span>
+            <span>HOBBY</span><span>HOPPA</span>
           </Link>
           <nav className="site-nav" aria-label="Hauptnavigation">
             <Link to="/">MATERIALBÖRSE</Link>
